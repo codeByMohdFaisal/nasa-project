@@ -1,5 +1,5 @@
 const express = require("express");
-const { httpGetAllPlanets } = require("../../controller/planets");
+const { httpGetAllPlanets } = require("./planets.controllers");
 
 const planetsRouter = express.Router();
 
